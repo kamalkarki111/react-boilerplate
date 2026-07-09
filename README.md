@@ -167,3 +167,9 @@ This project would not be possible without the support of these amazing folks. [
 
 This project is licensed under the MIT license, Copyright (c) 2019 Maximilian
 Stoiber. For more information see `LICENSE.md`.
+
+---
+
+## Agent update
+
+Add a README.md file to the repository with the same content as the existing README or source content.
